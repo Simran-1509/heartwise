@@ -1,0 +1,4 @@
+streamlit
+ucimlrepo
+scikit-learn
+pandas
