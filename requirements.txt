@@ -1,4 +1,8 @@
-streamlit
-ucimlrepo
-scikit-learn
-pandas
+# 64-bit CPython 3.12
+streamlit==1.55.0
+scikit-learn==1.8.0
+numpy==2.3.5
+scipy==1.17.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+pandas==2.3.3

@@ -1,0 +1,15 @@
+HeartWise V2  |  Local classroom demo
+
+1. Extract the ZIP first.
+2. Open HeartWise.html in Edge or Chrome. No installation or internet needed.
+3. Select a fictional case. Try the three models or open Compare models.
+
+Use fictional data only. Every score is educational and is not a clinical
+probability, diagnosis or prediction of future risk.
+
+For the full Python project, read README.md. With 64-bit Python 3.12 and
+the py launcher installed, run setup.bat once online, then run.bat offline.
+The optional offline wheel setup is explained in README.md.
+
+See HeartWise-V2-Guide.pdf for a one-page viva walkthrough.
+See VALIDATION.md and validation.json for actual evaluation results.
