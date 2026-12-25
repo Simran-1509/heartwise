@@ -4,7 +4,7 @@ import streamlit.components.v1 as components
 
 from build import portable
 
-st.set_page_config(page_title="HeartWise V2", page_icon=":material/ecg_heart:", layout="wide")
+st.set_page_config(page_title="HeartWise", page_icon=":material/ecg_heart:", layout="wide")
 # Fit the local component to the browser viewport. The document handles its own
 # responsive layout and scroll, isolated from Streamlit's default typography.
 st.html("""<style>

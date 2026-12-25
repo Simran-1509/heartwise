@@ -38,7 +38,7 @@ def portable():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
-<title>HeartWise V2 · Case explorer</title>
+<title>HeartWise · Case explorer</title>
 <link rel="icon" href="data:,">
 <style>body{margin:0;background:#f3f7f8}</style>
 </head><body>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
-<title>HeartWise V2 · Case explorer</title>
+<title>HeartWise · Case explorer</title>
 <link rel="icon" href="data:,">
 <style>body{margin:0;background:#f3f7f8}</style>
 </head><body>
@@ -547,7 +547,7 @@ function mountDashboard(root, model, report) {
   const picker = (id,label,value)=>`<div class="select"><select id="${id}" aria-label="${label}">${keys.map(k=>`<option value="${k}" ${k===value?"selected":""}>${names[k]}</option>`).join("")}</select>${icon("down",16)}</div>`;
 
   root.innerHTML=`<div class="mast"><div class="wrap bar">
-    <div class="brand">${logo}HeartWise<span>V2</span></div>
+    <div class="brand">${logo}HeartWise</div>
     <nav aria-label="Dashboard">${["Case explorer","Compare models","Data & method"].map((n,i)=>`<button data-page="${i}">${icon(["pulse","compare","book"][i],17)}${n}</button>`).join("")}</nav>
     <div class="local">${icon("lock",15)} Local demo</div>
   </div></div>
