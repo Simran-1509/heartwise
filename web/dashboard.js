@@ -79,7 +79,7 @@ function mountDashboard(root, model, report) {
   const picker = (id,label,value)=>`<div class="select"><select id="${id}" aria-label="${label}">${keys.map(k=>`<option value="${k}" ${k===value?"selected":""}>${names[k]}</option>`).join("")}</select>${icon("down",16)}</div>`;
 
   root.innerHTML=`<div class="mast"><div class="wrap bar">
-    <div class="brand">${logo}HeartWise<span>V2</span></div>
+    <div class="brand">${logo}HeartWise</div>
     <nav aria-label="Dashboard">${["Case explorer","Compare models","Data & method"].map((n,i)=>`<button data-page="${i}">${icon(["pulse","compare","book"][i],17)}${n}</button>`).join("")}</nav>
     <div class="local">${icon("lock",15)} Local demo</div>
   </div></div>
